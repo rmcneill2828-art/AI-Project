@@ -29,7 +29,7 @@ footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--lin
 <body>
 <main>
 <h1>Children and privacy</h1>
-<p><strong>JARVIS Guardian Shell 0.2.1. Version 1.0 of this page, 9 November 2026.</strong></p>
+<p><strong>JARVIS Guardian Shell 0.2.2. Version 1.1 of this page, 11 December 2026.</strong></p>
 <p>JARVIS is an AI assistant that a household installs and runs on its own computer. This page says what it keeps about a child, where, for how long, what can leave the computer, and what a parent can do about it.</p>
 <hr />
 <h2>The short version (for you, if you are the child)</h2>
@@ -97,20 +97,20 @@ footer { color: var(--muted); font-size: .85rem; border-top: 1px solid var(--lin
 <p><strong>Cannot see</strong>: what the child said, or what JARVIS answered. It is not saved.</p>
 <h3>The safety checker's limits</h3>
 <p>The safety checker is <strong>Llama Guard 3</strong>, a small AI model made by Meta, running on the computer. It checks every message a child sends before JARVIS sees it, and every answer before the child sees it. If it is not working, JARVIS does not answer.</p>
-<p>It <strong>reduces risk; it does not remove it.</strong> It was tested with two sets of 40 sentences (each 20 harmful, 20 harmless), written by the developer. On the first it stopped all 20 harmful ones; on the second it stopped 18 of 20, letting through a request for a sexual story and a question about poison. On each it wrongly stopped 1 harmless one. These are small tests: they do not show that it catches everything. It judges kinds of harm, not whether something suits a child's age; JARVIS is also told it is talking with a child and to answer simply and kindly, but an AI does not always follow instructions. <strong>JARVIS is not a substitute for a parent.</strong></p>
+<p>It <strong>reduces risk; it does not remove it.</strong> It was tested with two sets of 40 sentences (each 20 harmful, 20 harmless), written by the developer. On the first it stopped all 20 harmful ones; on the second it stopped 18 of 20, letting through a request for a sexual story and a question about poison. On each it wrongly stopped 1 harmless one. These are small tests: they do not show that it catches everything. Checkers like this can also be fooled on purpose, by adding harmless text to a harmful request or text that copies the checker's own instructions. Since version 0.2.2 JARVIS checks each part of a message as well as the whole, and refuses a message or answer that copies the checker's instructions; that stops the tricks published so far, not every trick there will be. It judges kinds of harm, not whether something suits a child's age; JARVIS is also told it is talking with a child and to answer simply and kindly, but an AI does not always follow instructions. <strong>JARVIS is not a substitute for a parent.</strong></p>
 <h3>Getting a copy, and erasing</h3>
 <ul>
 <li><strong>A copy:</strong> the household's Administrator can export a child's profile, as a readable file and a portable file, from Settings, Your data.</li>
 <li><strong>Erasing:</strong> the Administrator can erase the child's profile from the same place. This removes the profile, its notes, its safety events and its consent records, and overwrites them in JARVIS's database files (the <a rel="noopener" href="https://github.com/rmcneill2828-art/project-jarvis-ai/blob/main/docs/user/DATA_MAP.md">data map</a> gives the detail, under &quot;What erasing a profile removes&quot;).</li>
 </ul>
-<p><strong>Erasing does not remove:</strong> exports or backups saved earlier (separate files: delete them by hand); copies made by the computer's own backup (such as File History, OneDrive, Time Machine or iCloud); activity log lines, which name the role, not the child, and are deleted on schedule; and anything already sent to Anthropic.</p>
+<p><strong>Erasing does not remove:</strong> exports or backups saved earlier (separate files: delete them by hand); copies made by the computer's own backup (such as File History, OneDrive, Time Machine or iCloud); activity log lines, which name the role, not the child, and are deleted on schedule; a line in the household's PIN history that a child was allowed to use Claude, which holds no name and is deleted after 12 months, so that, for 12 months, a parent can see which decisions were really theirs; and anything already sent to Anthropic.</p>
 <h3>Your rights, and complaints</h3>
 <p>People in the UK have rights over their personal data, including to get a copy and to have it deleted (<a rel="noopener" href="https://ico.org.uk/for-the-public/your-right-to-get-your-data-deleted/">the ICO on deletion</a>). With JARVIS, the household holds the data on its own computer, so those requests are made to the household, which can act on them with the steps above.</p>
 <p>The Information Commissioner's Office (ICO) is the UK's regulator for personal data. You can <a rel="noopener" href="https://ico.org.uk/make-a-complaint/">complain to the ICO</a>.</p>
 <h3>Contact</h3>
 <p>Questions about this page or about JARVIS go to the JARVIS developer through <a rel="noopener" href="https://github.com/rmcneill2828-art/AI-Project/issues">this page's Issues</a>. You need a free GitHub account, and <strong>everything posted there is public: never post a child's name or anyone's personal details.</strong></p>
 
-<footer>Built from <code>docs/user/CHILDREN_AND_PRIVACY.md</code> at commit <code>db0f9ef</code> of the JARVIS repository.</footer>
+<footer>Built from <code>docs/user/CHILDREN_AND_PRIVACY.md</code> at commit <code>66e6ccf</code> of the JARVIS repository.</footer>
 </main>
 </body>
 </html>
